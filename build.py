@@ -20,11 +20,13 @@ def render(item, i, total, day):
     url = urlsplit(item['url'])
     key = (url.hostname, url.path.rstrip('/'))
     age = (day - date.fromisoformat(item['published'])).days
-    if url.scheme != 'https' or not url.hostname or key in seen or not 0 <= age <= 7:
+    # The inaugural issue includes one clearly dated look back at the Pachaug report.
+    retrospective = (day.isoformat() == '2026-12-28' and item['url'] == 'https://www.wfsb.com/2026/12/16/hikers-report-possible-bigfoot-sighting-pachaug-state-forest/')
+    if url.scheme != 'https' or not url.hostname or key in seen or not 0 <= age <= (12 if retrospective else 7):
         raise ValueError(f'Check source or publication date for {day} story {i}')
     seen.add(key)
-    if not isinstance(item['paragraphs'], list) or len(item['paragraphs']) < 2:
-        raise ValueError('Each story needs at least two paragraphs')
+    if not isinstance(item['paragraphs'], list) or not 4 <= len(item['paragraphs']) <= 6:
+        raise ValueError('Each story needs four to six paragraphs')
     body = '</p><p>'.join(map(clean, item['paragraphs']))
     region, title, deck, link, credit, published, place = (
         clean(item[k]) for k in 'region headline deck url credit published place'.split())
