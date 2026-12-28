@@ -78,5 +78,129 @@
     ],
     "image": "panel-4.webp",
     "alt": "Swimmers in Santa hats splash into the Irish Sea"
+  },
+  {
+    "region": "Vermont",
+    "place": "Montpelier, Vt.",
+    "credit": "Lucia DiDomenico · VTDigger",
+    "headline": "A Sunday workshop takes the chill out of drafty homes",
+    "deck": "Twenty volunteers turned a church hall into a production line for storm window inserts.",
+    "alt": "Volunteers stretch clear plastic over a wooden frame",
+    "paragraphs": [
+      "In one room at Bethany United Church of Christ, volunteers taped sheets of clear plastic to wooden frames. In another, a second crew used heat guns to pull the plastic taut and lined the edges with foam.",
+      "By the end of the process, each frame was ready to fit inside a window, blocking drafts without the expense of replacing it. The Maine nonprofit WindowDressers brings neighbours together to build the inserts at low cost.",
+      "There’s plenty of work for those crews in Vermont. According to Efficiency Vermont, a quarter of the state’s homes date back to before 1940."
+    ],
+    "published": "2026-12-25",
+    "image": "2026-12-28-6.webp",
+    "url": "https://vtdigger.org/2026/12/25/how-one-nonprofit-is-working-to-keep-vermonters-cozy-and-build-community/"
+  },
+  {
+    "region": "Ontario",
+    "place": "Collingwood, Ont.",
+    "credit": "Marg. Bruineman · OrilliaMatters",
+    "headline": "At 102, she’s still baking for hospice",
+    "deck": "Isabel Vincent makes just one kind of cookie. She measures her holiday batches in pounds.",
+    "alt": "A baker arranges shortbread on a tray",
+    "paragraphs": [
+      "By the middle of December, Isabel Vincent had baked and packed seven pounds of shortbread. She still had five pounds to go.",
+      "At 102, Vincent uses a recipe that predates the Second World War. Shortbread is the only thing she bakes, and she makes it throughout the year to support Hospice Georgian Triangle.",
+      "Long before this year’s holiday rush, Vincent sold her cookies at the Collingwood farmers market. From 2016 through 2019, she turned the profits over to the hospital, sometimes as much as $2,000 in a month."
+    ],
+    "published": "2026-12-24",
+    "image": "2026-12-28-7.webp",
+    "url": "https://www.orilliamatters.com/local-news/local-shortbread-queen-102-still-uses-pre-second-world-war-recipe-13157897"
+  },
+  {
+    "region": "Ireland",
+    "place": "County Donegal",
+    "credit": "Donegal Daily",
+    "headline": "A summer climb brings nearly €15,000 home to Donegal",
+    "deck": "The walkers got their final tally just in time for Christmas.",
+    "alt": "Walkers follow a rocky mountain trail overlooking the Irish coast",
+    "paragraphs": [
+      "More than a dozen walkers climbed Croagh Patrick on August 15 with a fundraising goal of €12,500. In a Christmas update, the group announced it had collected €14,942.97.",
+      "The biggest share of the proceeds from No Mountain High Enough will go to Solace Donegal Cancer Support Centre. It will receive three quarters of the money to support people facing cancer and their families. The climb also benefits St Peter’s Church of Ireland in Killaghtee."
+    ],
+    "published": "2026-12-23",
+    "image": "2026-12-28-8.webp",
+    "url": "https://www.donegaldaily.com/lifestyle/mountains-of-generosity-help-donegal-fundraiser-smash-target-668637"
+  },
+  {
+    "region": "Ontario",
+    "place": "Orillia, Ont.",
+    "credit": "OrilliaMatters Staff · Boots and Hearts Barn Burner announcement",
+    "headline": "A boost for young players comes down to skates and ice time",
+    "deck": "A regional fundraiser is helping local hockey associations cover the costs of getting kids on the ice.",
+    "alt": "Young hockey players practise on an indoor rink",
+    "paragraphs": [
+      "The Orillia Minor Hockey Association is among the local groups receiving help from the Boots and Hearts Barn Burner. The fundraiser announced donations for youth hockey programs across the region.",
+      "The groups can put the money toward equipment, rink time and developing programs for young players. Other recipients include the Barrie Jr. Sharks and the Barrie Minor Hockey Association."
+    ],
+    "published": "2026-12-24",
+    "image": "2026-12-28-9.webp",
+    "url": "https://www.orilliamatters.com/local-news/barn-burner-donates-7500-to-local-minor-hockey-groups-13165941"
+  },
+  {
+    "region": "Texas",
+    "place": "Fort Worth",
+    "credit": "Bo Evans · CBS Texas",
+    "headline": "He came back to the hospital dressed as Santa",
+    "deck": "After receiving a kidney from his son, Ray Lewis returned to the hospital in a red suit.",
+    "alt": "Santa waves to hospital staff in a hallway",
+    "paragraphs": [
+      "Ray Lewis had wanted to play Santa Claus for years. After a kidney transplant at Texas Health Fort Worth, he finally felt well enough to do it. Among the stops on his Christmas rounds was the hospital where he had the operation.",
+      "Lewis had been on dialysis and had turned down his son’s offer of a kidney more than once. Then his son, by now a father of four, joked that he had eight kidneys in reserve should he ever need one.",
+      "That did it. Father and son underwent surgery in November 2024. Two years later, Lewis gets to see what happens when Santa walks into a room."
+    ],
+    "published": "2026-12-23",
+    "image": "2026-12-28-10.webp",
+    "url": "https://www.cbsnews.com/texas/news/kidney-transplant-santa-claus-christmas-cheer-december-2026/"
+  },
+  {
+    "region": "New Hampshire",
+    "place": "North Conway, N.H.",
+    "credit": "The Conway Daily Sun",
+    "headline": "Engineers put $10,000 toward local grocery bills",
+    "deck": "Families can use the help at farmers markets or toward a share of a farm’s harvest.",
+    "alt": "A farmer passes a basket of vegetables to a shopper",
+    "paragraphs": [
+      "Each year, employees at HEB Engineers choose where their firm’s year-end gift will go. This time they picked Mount Washington Valley Eaters and Growers, a group of farmers and local food advocates.",
+      "The $10,000 gift will support Food for All. The program helps households that struggle to afford fresh food even when their income puts federal assistance out of reach.",
+      "Families receive vouchers they can spend at farmers markets or use to join a community-supported agriculture program. That means the money also reaches the farms growing the food."
+    ],
+    "published": "2026-12-25",
+    "image": "2026-12-28-11.webp",
+    "url": "https://www.conwaydailysun.com/business/local/heb-donates-10-000-to-mount-washington-valley-eaters-and-growers/article_d8cdc3a7-f4e9-445c-9a49-464d6e2a9598.html"
+  },
+  {
+    "region": "Ireland",
+    "place": "Letterkenny",
+    "credit": "Donegal Daily",
+    "headline": "An office full of Secret Santas finds gifts for 100 children",
+    "deck": "A Letterkenny team returned for a fourth year of holiday shopping for Donegal families.",
+    "alt": "Colleagues gather wrapped gifts around an office Christmas tree",
+    "paragraphs": [
+      "For 100 children across County Donegal, a Christmas present this year came from someone at a Letterkenny office. Employees of Tata Consultancy Services volunteered to shop as Secret Santas for a countywide toy appeal.",
+      "The gifts went to The Parenting Organisation Donegal, which runs the appeal for local families. This was the fourth year the Letterkenny staff had taken part."
+    ],
+    "published": "2026-12-25",
+    "image": "2026-12-28-12.webp",
+    "url": "https://www.donegaldaily.com/business/100-donegal-children-wake-to-gifts-thanks-to-tcs-team-668206"
+  },
+  {
+    "region": "Ontario",
+    "place": "Fort Erie, Ont.",
+    "credit": "Kris Dube · BarrieToday",
+    "headline": "For his 42nd Christmas Eve outing, Santa took a paddleboard",
+    "deck": "John Fulton was 24 when he began his holiday trips on the water to help people facing homelessness.",
+    "alt": "Santa balances on a paddleboard in choppy water",
+    "paragraphs": [
+      "The water was about 7°C when John Fulton took his paddleboard out on Lake Erie and the Niagara River on Christmas Eve. Choppy conditions greeted him on his 42nd annual outing.",
+      "Fulton, now 66, grew up in Fort Erie. Known locally as Surfing Santa, he has spent decades using his December trips to attract donations and attention for Niagara groups working with people experiencing poverty and homelessness."
+    ],
+    "published": "2026-12-24",
+    "image": "2026-12-28-13.webp",
+    "url": "https://www.barrietoday.com/local-news/surfing-santa-braves-choppy-waters-in-fight-against-homelessness-13170618"
   }
 ]
