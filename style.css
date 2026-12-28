@@ -1,24 +1,55 @@
-body{background:#faf7ed;color:#182d2b;margin:4vw auto;padding:0 5%;max-width:1050px;font:20px Georgia,serif}
+*{box-sizing:border-box}
+body{background:#fbfaf6;color:#132f42;width:min(91%,1240px);margin:auto;font:17px/1.52 Arial,sans-serif}
 a{color:inherit;text-decoration:none}
-a:hover,small a{text-decoration:underline;text-underline-offset:4px}
-header{text-align:center;font:bold clamp(30px,8vw,100px)/1 "Times New Roman";letter-spacing:-.055em}
-nav,b,footer{font:bold 12px/1.6 Arial;letter-spacing:1.4px;text-transform:uppercase;color:#91391e}
-nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin:18px 0 28px}
-main{display:grid;grid-template-columns:1fr 1fr;gap:2em 4vw}
-main a:first-child{grid-column:1/-1;text-align:center;background:#e5ebdf;padding:3% 6%}
-h2{font:bold 1.7em/1.04 "Times New Roman";letter-spacing:-.025em;margin:10px 0}
-main a:first-child h2,article h2{font-size:clamp(35px,5vw,67px)}
-i{display:block;line-height:1.35;color:#455650;margin-bottom:12px}
-article{max-width:740px;margin:0 auto;padding:4vh 0;display:none}
-article:target{display:block}
-body:has(article:target) main,body:has(article:target) footer{display:none}
-small{font:15px/1.6 Arial}
-p{line-height:1.56}
-footer{text-align:center;margin:48px}
- @media(max-width:640px){main{display:block}
-main a{display:block;margin-bottom:28px}
-body{font-size:18px}
+a:focus-visible{outline:3px solid #c24a19;outline-offset:4px}
+header,nav,.brand{display:flex;align-items:center;justify-content:space-between}
+header{padding:26px 0 20px}
+.brand,h1,h2,h3,footer{font:bold 34px/1.06 Georgia,serif;letter-spacing:-.04em}
+.brand{font-size:clamp(28px,4vw,52px);gap:.28em}
+svg{width:1.18em}
+.pill,strong,nav{font:bold 14px/1.4 Arial}
+.pill{border-radius:30px;padding:10px 17px;background:#e7eceb}
+.pill:hover{background:#d5e1df}
+nav{padding:14px 0 24px;gap:10px}
+b{font:bold 12px/1.4 Arial;color:#ac421b;text-transform:uppercase;letter-spacing:.105em}
+main nav b:before{content:"";display:inline-block;width:8px;height:8px;background:#e96831;border-radius:100%;margin-right:8px}
+img{width:100%;height:auto;display:block;border-radius:16px}
+.card{display:flex;flex-direction:column;gap:16px}
+main>.card{display:grid;grid-template-columns:1.24fr 1fr;align-items:center;background:#112e41;color:white;border-radius:22px;overflow:hidden;gap:0}
+main>.card img{border-radius:0;height:100%;object-fit:cover}
+main>.card div{padding:clamp(24px,3.2vw,48px)}
+main>.card b{color:#ffc36b}
+h1,main>.card h2{font-size:clamp(36px,3.7vw,56px);margin:.26em 0}
+p{margin:12px 0 18px}
+.card p{color:#45606c}
+main>.card p{color:#e0e9ed;font-size:clamp(16px,1.4vw,20px)}
+main>.card strong{background:#ffbb56;color:#112e41;padding:12px 20px;border-radius:28px;display:inline-block}
+h3{margin:40px 0 22px}
+section{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+section h2{font-size:clamp(23px,2vw,30px);margin:6px 0}
+section p{font-size:16px}
+.card:hover h2,nav a:hover,.entry:hover h2,small a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+footer{text-align:center;font-size:24px;margin:64px auto 36px;letter-spacing:-.02em}
+small,figcaption{font:14px/1.6 Arial;color:#46616c;letter-spacing:0}
+article{max-width:740px;display:none;margin:auto;padding:18px 0;font:21px/1.62 Georgia,serif}
+article:target,.entry{display:block}
+body:has(article:target) main{display:none}
+article nav{padding:20px 0 32px}
+figure{margin:24px 0}
+figcaption{text-align:right;font-size:12px}
+.deck{font:20px/1.45 Arial;color:#47606a}
+.entry{padding:18px 0}
+.entry h2{margin:8px 0}
+@media(max-width:1000px){section{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){
+header{padding:20px 0 8px;gap:4px}
+.brand{font-size:5.7vw}
+.pill{font-size:11px;padding:8px}
+nav,nav b{font-size:11px;letter-spacing:0}
+main>.card{display:block}
+main>.card img{height:auto}
+main>.card h2,h1{font-size:32px}
+article{font-size:19px}
 }
-@media print{article{display:block;break-before:page}
-nav{display:none}
-}
+@media(max-width:540px){section{grid-template-columns:1fr;gap:32px}h3{font-size:29px}section h2{font-size:27px}}
+@media print{article{display:block;break-before:page}nav,.pill{display:none}}
